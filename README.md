@@ -34,8 +34,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Github || Solution Here](https://github.com/Yaseeru/Product-list-with-cart)
+- Live Site URL: [Netlify || Live Url](https://product-list-with-card-solution.netlify.app/)
 
 ## My process
 
